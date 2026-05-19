@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "optimalhit",
+  "version": "1.0.0",
+  "name": "OptimalHit",
+  "description": "Renders a dark red dot on the closest point of enemy hitboxes within 3-block reach.",
+  "authors": ["you"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.optimalhit.mod.OptimalHitMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
